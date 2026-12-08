@@ -25,6 +25,8 @@ jobs:
 
       - name: Build and test backend
         working-directory: Backend/chatbot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: mvn -B clean verify
 
   frontend:
@@ -41,3 +43,4 @@ jobs:
           test -f index.html
           test -f style.css
           test -f script.js
+
