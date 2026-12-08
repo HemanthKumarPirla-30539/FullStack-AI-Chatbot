@@ -9,7 +9,7 @@ on:
 
 jobs:
   backend:
-    name: Backend CI
+    name: Backend CI 
     runs-on: ubuntu-latest
 
     steps:
